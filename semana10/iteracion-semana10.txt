@@ -1,0 +1,7 @@
+Crear el formulario de derecho de petición y agregar la protección de acceso solo para usuarios registrados
+porque son la base del proyecto sin el formulario no se puede recibir las solicitudes y sin la protección cualquiera podría ver información privada
+que hace lo que debe cumplir que se revisó bien y que queda guardado en el repositorio
+funciona como se espera
+se probó sin errores
+se subió correctamente a GitHub
+cumple todo lo que se pidió

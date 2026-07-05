@@ -1,0 +1,7 @@
+Evento: nuevo formulario de derecho de petición registrado.
+ 
+Acción: enviar aviso a Telegram.
+ 
+Mensaje: "Nueva solicitud recibida. Revisar y dar trámite."
+ 
+Información que no debe enviarse: nombres completos, cédulas, direcciones, teléfonos, claves o cualquier dato sensible.
